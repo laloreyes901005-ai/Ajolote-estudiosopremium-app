@@ -1,5 +1,4 @@
-name: Ajolote Estudioso Premium App
-
+ name: Ajolote Estudioso Premium App
 on:
   workflow_dispatch:
   push:
