@@ -1,4 +1,4 @@
- name: Ajolote Estudioso Premium App
+ name:AjoloteEstudiosoPremiumApp
 on:
   workflow_dispatch:
   push:
